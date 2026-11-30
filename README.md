@@ -39,7 +39,14 @@ https://tokyommm510-cloud.github.io/mikaeshi-machi/
 
 ## 画像
 
-いまの風景はSVGで描いたイラストです。写真はまだ入れていません。入れるときは商用利用可のフリー素材だけを使い、ここに出典とクレジット条件を書きます。
+写真は [Unsplash](https://unsplash.com/) のものを使っています。[Unsplash License](https://unsplash.com/license) で、商用利用可・クレジット表記は任意です（ここでは明記しています）。画像は Unsplash の配信サーバー（images.unsplash.com）から直接読み込んでいます。
+
+| 使っている場所 | 写真 | 撮影者 |
+|---|---|---|
+| トップ（index.html）、橋のお知らせ（news-hashi.html） | [雪の川にかかる橋](https://unsplash.com/photos/a-bridge-over-a-river-surrounded-by-snow-covered-trees-jn05Wc28jbI) | [Rui Hao Lim](https://unsplash.com/@ruii_hao) |
+| くらしのガイド（kurashi.html） | [雪の町道と電線](https://unsplash.com/photos/a-snow-covered-street-with-power-lines-and-houses-cGcctSpvY9U) | [Gaku Suyama](https://unsplash.com/@gakusuyama) |
+
+写真の実際の場所は見返町とは関係ありません。キャプションはフィクションです。
 
 ## フォント
 

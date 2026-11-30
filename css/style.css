@@ -137,3 +137,10 @@ footer.site { border-top: 1px solid var(--line); background: var(--surface); fon
 footer.site .wrap { padding-block: 18px 24px; display: grid; gap: 6px; }
 .linkish { font: inherit; background: none; border: 0; padding: 0; color: var(--muted); text-decoration: underline; cursor: pointer; }
 .fiction { font-size: .72em; opacity: .55; margin-top: 10px; }
+
+/* 写真 */
+.hero-fig { aspect-ratio: 5 / 2; object-fit: cover; }
+figure.photo { margin: 0 0 16px; }
+figure.photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: 4px; background: #dfe5e1; }
+figure.photo figcaption { font-size: .78em; color: var(--muted); padding-top: 4px; }
+ul.news .tag { justify-self: start; }

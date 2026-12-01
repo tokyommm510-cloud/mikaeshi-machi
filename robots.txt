@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /mikaeshi-machi/cgi-bin/
+Disallow: /mikaeshi-machi/chiiki/
+Disallow: /mikaeshi-machi/tmp/

@@ -1,0 +1,94 @@
+*{box-sizing:border-box}
+html{font-size:15px;background:#000}
+body{margin:0;background:#0a0b0c;color:#b4b8bb;font-family:"MS PGothic","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;line-height:1.8}
+a{color:#c9a46b}
+.cw{max-width:960px;margin:0 auto;padding:0 16px}
+.ub{border-bottom:1px solid #2a2d30;background:#060707}
+.ub .cw{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px}
+.ub-sys{font-size:.85rem;letter-spacing:.12em;color:#80868b}
+.ub-sys b{color:#c9cdd0;font-weight:normal}
+#u-search{display:flex;gap:6px}
+#u-search input{font:inherit;font-size:.9rem;background:#111315;color:#d0d3d5;border:1px solid #3a3e42;padding:4px 8px;width:14em}
+#u-search button{font:inherit;font-size:.85rem;background:#24282b;color:#c9cdd0;border:1px solid #3a3e42;padding:4px 12px;cursor:pointer}
+#u-msg{color:#b0473f;min-height:1.8em;margin:10px 0 0;font-size:.9rem}
+main{padding-top:8px;padding-bottom:40px}
+.u-intro{color:#80868b;margin-top:40px}
+h1{font-size:1.25rem;color:#d6d9db;border-left:4px solid #8c2f2a;padding-left:10px;margin:18px 0 4px;font-weight:normal;letter-spacing:.05em}
+h2{font-size:1rem;color:#cfd2d4;margin:20px 0 4px;font-weight:normal}
+h3{font-size:.95rem;color:#cfd2d4;margin:16px 0 2px}
+b{color:#e0c48f;font-weight:normal}
+.u-crumb{font-size:.8rem;color:#5f6468;margin:0}
+.u-meta{font-size:.82rem;color:#8c2f2a;margin:0 0 14px;letter-spacing:.06em}
+.u-note{font-size:.88rem;color:#80868b;margin-top:18px}
+.u-paper{background:#131517;border:1px solid #26292c;padding:10px 20px 16px}
+.u-paper .r{text-align:right}
+.u-paper ol{padding-left:1.8em}
+.u-dl{margin:0 0 8px}.u-dl dt{font-weight:bold;margin-top:10px}.u-dl dd{margin:2px 0 0 1.2em}
+.u-add{color:#80868b;font-size:.88rem;margin-top:22px}
+.u-card{border-collapse:collapse;width:100%;max-width:720px;font-size:.92rem}
+.u-card th,.u-card td{border:1px solid #2c3033;padding:7px 10px;text-align:left;vertical-align:top}
+.u-card th{background:#15181a;color:#9aa0a4;font-weight:normal;white-space:nowrap;width:8.5em}
+.u-tablebox{overflow-x:auto}
+.u-ledger{border-collapse:collapse;width:100%;min-width:760px;font-size:.86rem}
+.u-ledger th,.u-ledger td{border:1px solid #2c3033;padding:6px 7px;text-align:left;vertical-align:top}
+.u-ledger th{background:#15181a;color:#9aa0a4;font-weight:normal;white-space:nowrap}
+.u-ledger td:first-child{white-space:nowrap;font-family:monospace}
+.kuro{background:#000;color:#000;outline:1px solid #2f3336;padding:0 2px;user-select:none}
+.u-pending td{color:#8c8f92;font-style:italic}
+.u-you td{background:#1d0f0e;color:#e7d6d2}
+.u-seats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;max-width:720px;margin:10px 0 16px}
+.seat{border:1px solid #2c3033;background:#121416;padding:8px 10px;font-size:.8rem;color:#6f7579;min-height:64px}
+.seat span{display:block;font-size:.95rem;color:#c3c7ca}
+.seat small{display:block;color:#8c2f2a;font-size:.75rem}
+.seat.oku{grid-column:1/-1;border-color:#5b2420;background:#170c0b}
+.u-letter{margin-top:44px;border-top:1px solid #2c3033;padding-top:24px;max-width:640px;color:#cfd2d4}
+.u-to{font-weight:bold}
+.u-from{text-align:right;margin-top:22px}
+.uf{font-size:.75rem;color:#4b5054;text-align:center;padding:8px 0 28px}
+
+.found-count{position:fixed;right:10px;bottom:8px;z-index:50;font:11px/1.4 ui-monospace,Menlo,Consolas,monospace;color:#5d6266;letter-spacing:.08em;pointer-events:none}
+.found-count.done{color:#a8433c}
+/* 機構側の文書 */
+.org .ub{background:#07090a;border-bottom-color:#26302b}
+.org .ub-sys b{color:#b9c4bd}
+.org h1{border-left-color:#4f6457}
+.org .u-meta{color:#6f8577}
+/* 最後のページだけに出る、表のサイトのままのリンク */
+.u-back{margin:48px 0 8px;text-align:center}
+.u-back a{display:inline-block;background:#fff;color:#1a56a8;border:1px solid #c9d3df;border-radius:4px;padding:10px 22px;font:15px/1.5 "Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;text-decoration:underline}
+/* 書類に貼られた顔写真 */
+.u-cardwrap{display:flex;align-items:flex-start;gap:14px;max-width:720px}
+.u-cardwrap .u-card{flex:1;min-width:0}
+.u-id{order:2;margin:0;width:112px;flex:none}
+.u-id img,.u-idimg{display:block;width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;border:1px solid #2c3033;filter:grayscale(.25) contrast(1.03)}
+.u-idimg{width:96px;margin-bottom:6px}
+.u-id figcaption{font-size:.7rem;line-height:1.4;color:#6f7579;margin-top:4px}
+.u-thumb{width:44px;padding:4px!important;text-align:center!important;vertical-align:middle!important}
+.u-thumb img{display:block;width:40px;height:53px;object-fit:cover;filter:grayscale(.3)}
+.u-thumb span{display:block;font-size:.65rem;line-height:1.3;color:#5f6468}
+@media (max-width:560px){.u-cardwrap{flex-direction:column}.u-id{order:0;width:96px}}
+.u-photo{margin:6px 0 18px;max-width:720px}
+.u-photo img{display:block;width:100%;height:auto;filter:grayscale(.35) brightness(.8)}
+.u-photo figcaption{font-size:.75rem;color:#6f7579;margin-top:4px}
+.u-quote{border-left:3px solid #5b2420;padding-left:10px;color:#e7d6d2;font-size:.92rem}
+
+.u-tale{background:#e9e0cb;color:#2b2723;font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif;padding:22px 26px 26px;line-height:2.15;letter-spacing:.05em;border:1px solid #26292c}
+.u-tale h2{font-weight:normal;text-align:center;letter-spacing:.4em;font-size:1.3rem;margin:6px 0 18px;color:#2b2723}
+.u-tale p{margin:0 0 1em;text-indent:1em}
+.u-tale figure{margin:20px -8px}
+.u-tale img{width:100%;height:auto;display:block}
+.u-tale figcaption{font-size:.82rem;color:#6e655c;text-align:center;margin-top:6px;text-indent:0}
+.u-tale .src{text-align:right;font-size:.85rem;color:#6e655c;text-indent:0;margin-top:20px}
+.u-photo1{display:flex;gap:16px;align-items:flex-end;margin:10px 0 16px}
+.u-photo1 img{width:150px;height:auto;filter:grayscale(.6) sepia(.25);border:1px solid #3a3e42}
+.u-photo1 p{color:#80868b;font-size:.88rem;margin:0}
+@media (max-width:600px){.u-tale{padding:16px 16px 20px}.u-tale figure{margin:16px -4px}}
+
+/* ログイン */
+.u-login{max-width:420px;background:#131517;border:1px solid #26292c;padding:14px 20px 8px}
+.u-login label{display:block;font-size:.9em;margin-bottom:4px}
+.u-login input{display:block;width:100%;box-sizing:border-box;font:inherit;font-size:max(16px,.95em);padding:6px 8px;background:#0c0d0e;color:#ddd;border:1px solid #3a3e42;border-radius:2px}
+.u-login small{display:block;font-size:.78em;opacity:.7;margin-top:4px}
+.u-login button{font:inherit;padding:5px 22px;background:#2a2e32;color:#ddd;border:1px solid #4a4f54;border-radius:2px;cursor:pointer}
+.u-login .u-err{color:#e08a7a;min-height:1.2em;margin:4px 0}
+.u-login .u-hint{font-size:.85em;opacity:.8;border-top:1px solid #26292c;padding-top:8px}
